@@ -1,6 +1,6 @@
 # 报名
 
-自我介绍：learnlearnlearn
+自我介绍：来自中央财经大学
 
 微信号：wxk9229wxk
 
